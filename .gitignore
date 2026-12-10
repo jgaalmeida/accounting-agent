@@ -12,4 +12,3 @@ wheels/
 # Ignore also This
 .env 
 *.db
-.ipynb_checkpoints

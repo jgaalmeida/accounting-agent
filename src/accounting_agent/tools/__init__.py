@@ -1,0 +1,4 @@
+from accounting_agent.tools.consultar_plano_de_contas import consultar_plano_de_contas
+from accounting_agent.tools.registrar_lancamento import registrar_lancamento
+
+TOOLS = [consultar_plano_de_contas, registrar_lancamento]
