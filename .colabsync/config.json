@@ -15,6 +15,7 @@
     ".colabsync/**",
     "*.tmp",
     "*.log"
+    ".env",
   ],
   "maxFileSize": 524288000,
   "transferConcurrency": 3
